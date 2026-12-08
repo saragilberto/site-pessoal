@@ -1,0 +1,16 @@
+Na sexta-feira recebemos estudantes do IF Barbacena na SH3, e foi uma tarde que valeu muito.
+
+Um dos sócios da empresa abriu a conversa apresentando a SH3. Depois eu assumi com o tema "Como construímos software na SH3 hoje": a stack nova, a IA como parceira de desenvolvimento e os modelos que rodam dentro de casa.
+
+Mostrei a stack que virou padrão para todos os nossos produtos: Laravel 12, Vue 3 com TypeScript, PostgreSQL 17, Docker, testes automáticos e um design system próprio. Seis peças, o mesmo padrão em tudo.
+
+Em cima disso, apresentei a fábrica de software agêntica que a gente opera: toda demanda vira um card, cada agente tem uma função só, quem escreve não confere, sem evidência não passa, e uma pessoa aprova antes de qualquer coisa ir para produção.
+
+A pergunta que mais ficou foi: se os agentes escrevem o código, o que sobra para as pessoas? Sobra decidir, revisar e aprovar. Por isso, para quem está começando, o que mais importa é saber ler código, escrever requisitos claros, testar e entender bem lógica, SQL e Git.
+
+Obrigada ao IF Barbacena pelo convite e aos estudantes pelas perguntas e pela atenção.
+
+Escrevi o detalhe do loop aqui:
+https://saracgpereira.com/writing/the-agent-that-writes-does-not-check/
+
+#IA #desenvolvimentodesoftware #educação #IFBarbacena

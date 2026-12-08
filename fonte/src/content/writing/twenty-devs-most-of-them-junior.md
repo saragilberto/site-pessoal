@@ -1,9 +1,9 @@
 ---
 title: 'Twenty junior devs and a suggestion they did not have to understand'
 description: 'CLAUDE.md can ask a junior dev to "read carefully before accepting" — it cannot make it true. A PreToolUse hook that blocks a write to a sensitive path unless the assistant already wrote a one-line justification in the preceding transcript turn, read straight out of the JSONL Claude Code hands the hook, not a flag passed in on trust.'
-pubDate: 2026-10-08
+pubDate: 2026-10-26
 tags: ['agent-harness-cookbook', 'Claude Code', 'hooks', 'onboarding']
-draft: true
+draft: false
 ---
 
 `regra-com-mecanismo` picked a rule that's easy to state cleanly: never
