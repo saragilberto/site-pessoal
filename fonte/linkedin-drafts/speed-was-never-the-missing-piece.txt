@@ -1,0 +1,9 @@
+Uma empresa tentou squads sem papéis fixos, inspirada em como labs de IA organizam times. As primeiras semanas pareceram mais rápidas. Depois de um mês, todo mundo voltou para as funções antigas.
+
+A leitura mais interessante não foi "voltamos ao normal". Foi perceber que velocidade nunca tinha sido o gargalo. O que faltava era direção sobre o que construir e alguém acompanhando se o resultado era bom. Agentes tornaram produzir barato. Não ajudam em nada a decidir o que vale a pena produzir.
+
+Isso muda o papel de quem define direção, muda como times técnicos participam de decisão de produto, e muda até a resposta pra ferramentas internas inseguras: a saída não é proibir, é dar um ambiente controlado pra experimentar.
+
+Escrevi sobre essa discussão e o que ela revela sobre papéis, contexto e julgamento.
+
+https://saracgpereira.com/writing/speed-was-never-the-missing-piece/
